@@ -1,0 +1,20 @@
+# Binary hasil compile
+kmeans-hpc-macos/kmeans
+kmeans-hpc-macos/omp_test
+*.exe
+*.o
+
+# Sistem
+.DS_Store
+~$*.xlsx
+__pycache__/
+
+# Catatan pribadi (lokal saja)
+PROMPT_*.md
+
+# Data & hasil (lokal saja, repo hanya berisi kode + grafik)
+*.csv
+*.xlsx
+*.txt
+kmeans-hpc-*/ringkasan_hasil.md
+kmeans-hpc-*/cadangan/
